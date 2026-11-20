@@ -1,0 +1,751 @@
+fecha,producto,categoría,cantidad,precio,costo
+2026-02-14,Cuaderno A4 Rayado,Papelería,4,,7.20
+2026-02-18,Teclado Compacto,Tecnología,6,83.52,52.50
+2026-06-15,Audífonos USB-C,Tecnología,5,63.61,38.00
+2026-01-07,Termo Acero 500ml,Hogar,7,38.30,21.00
+2026-05-24,Audífonos USB-C,Tecnología,4,62.14,38.00
+2026-05-12,Mochila Urbana,Accesorios,6,115.07,68.00
+2026-01-25,Mouse Inalámbrico,Tecnología,8,47.58,29.00
+2026-06-29,Audífonos USB-C,Tecnología,8,59.75,38.00
+15/03/2026,Termo Acero 500ml,Hogar,8,40.33,21.00
+2026-05-07,Mouse Inalámbrico,Tecnología,8,46.46,29.00
+2026-02-29,,Tecnología,0,-10.00,29.00
+2026-05-29,Resaltador Pastel,Papelería,3,5.02,2.10
+2026-01-04,Audífonos USB-C,Tecnología,7,61.96,38.00
+2026-01-31,Audífonos USB-C,Tecnología,6,63.18,38.00
+2026-06-23,Mouse Inalámbrico,Tecnología,4,46.76,29.00
+2026-03-12,Mouse Inalámbrico,Tecnología,3,45.87,29.00
+2026-06-29,Lapicero Gel Azul,Papelería,6,3.53,1.40
+2026-02-24,Cuaderno A4 Rayado,Papelería,2,12.95,7.20
+2026-05-10,Teclado Compacto,Tecnología,7,89.24,52.50
+2026-01-20,Mochila Urbana,Accesorios,5,105.10,68.00
+2026-05-07,Lámpara LED Escritorio,Hogar,7,71.72,44.00
+2026-05-24,Lámpara LED Escritorio,Hogar,6,75.58,44.00
+2026-01-01,Audífonos USB-C,Tecnología,4,61.48,38.00
+2026-01-31,Soporte Laptop,Accesorios,5,56.67,31.00
+2026-03-11,Termo Acero 500ml,Hogar,5,41.65,21.00
+2026-06-17,Cuaderno A4 Rayado,Papelería,2,12.82,7.20
+2026-01-03,Cable HDMI 2m,Accesorios,5,22.70,10.50
+2026-05-13,Soporte Laptop,Accesorios,1,54.85,31.00
+2026-05-04,Resaltador Pastel,Papelería,2,4.93,2.10
+2026-02-03,Resaltador Pastel,Papelería,4,4.77,2.10
+2026-01-26,Lámpara LED Escritorio,Hogar,1,70.74,44.00
+2026-05-22,Resaltador Pastel,Papelería,5,4.75,2.10
+2026-06-01,Lapicero Gel Azul,Papelería,8,3.53,1.40
+2026-03-18,Lámpara LED Escritorio,Hogar,8,70.48,44.00
+2026-01-22,Mochila Urbana,Accesorios,3,108.67,68.00
+2026-03-13,Termo Acero 500ml,Hogar,3,40.26,21.00
+2026-05-16,Lámpara LED Escritorio,Hogar,6,74.47,44.00
+2026-01-31,Audífonos USB-C,Tecnología,3,64.84,38.00
+2026-02-14,Lapicero Gel Azul,Papelería,7,3.58,1.40
+2026-05-11,Termo Acero 500ml,Hogar,8,39.60,gratis
+2026-06-21,Mochila Urbana,Accesorios,7,108.13,68.00
+2026-03-01,Resaltador Pastel,Papelería,4,4.78,2.10
+2026-02-26,Teclado Compacto,Tecnología,6,87.10,52.50
+2026-06-01,Cuaderno A4 Rayado,Papelería,1,12.11,7.20
+2026-02-06,Lapicero Gel Azul,Papelería,4,3.67,1.40
+2026-01-26,Cable HDMI 2m,Accesorios,6,21.86,10.50
+2026-06-28,Resaltador Pastel,Papelería,8,5.03,2.10
+2026-05-28,Teclado Compacto,Tecnología,4,81.55,52.50
+2026-05-18,Termo Acero 500ml,Hogar,2,38.90,21.00
+2026-05-19,Cuaderno A4 Rayado,Papelería,1,12.47,7.20
+2026-01-24,Termo Acero 500ml,Hogar,7,40.43,21.00
+2026-03-04,Audífonos USB-C,Tecnología,8,63.01,38.00
+2026-05-11,Lámpara LED Escritorio,Hogar,7,75.27,44.00
+2026-05-26,Teclado Compacto,Tecnología,1,88.70,52.50
+2026-05-26,Cable HDMI 2m,Accesorios,6,21.59,10.50
+2026-03-25,Cuaderno A4 Rayado,Papelería,1,11.93,7.20
+2026-01-29,Lámpara LED Escritorio,Hogar,2,74.26,44.00
+2026-01-27,Teclado Compacto,Tecnología,8,85.74,52.50
+2026-03-25,Lapicero Gel Azul,Papelería,7,3.53,1.40
+2026-06-01,Mochila Urbana,Accesorios,3,112.67,68.00
+2026-06-30,Audífonos USB-C,Tecnología,5,60.06,38.00
+2026-05-20,Mochila Urbana,Accesorios,2,106.18,68.00
+2026-03-26,Cable HDMI 2m,Accesorios,5,inf,10.50
+2026-01-20,Lapicero Gel Azul,Papelería,8,3.51,1.40
+2026-06-13,Mochila Urbana,Accesorios,5,111.48,68.00
+2026-05-20,Lapicero Gel Azul,Papelería,4,3.43,1.40
+2026-03-14,Mochila Urbana,Accesorios,6,113.55,68.00
+2026-06-04,Soporte Laptop,Accesorios,3,52.34,31.00
+2026-03-25,Soporte Laptop,Accesorios,1,54.30,31.00
+2026-02-02,Lámpara LED Escritorio,Hogar,2,76.59,44.00
+2026-06-25,Lapicero Gel Azul,Papelería,1,3.54,1.40
+2026-01-22,Mochila Urbana,Accesorios,4,113.68,68.00
+2026-05-19,Termo Acero 500ml,Hogar,7,38.92,21.00
+2026-02-07,Soporte Laptop,Accesorios,8,54.93,31.00
+2026-03-04,Mochila Urbana,Accesorios,7,113.15,68.00
+2026-01-22,Mouse Inalámbrico,Tecnología  ,2,46.33,29.00
+2026-01-08,Cable HDMI 2m,Accesorios,7,22.77,10.50
+2026-01-09,Termo Acero 500ml,Hogar,4,nan,21.00
+2026-01-08,Soporte Laptop,Accesorios,3,52.78,31.00
+2026-01-18,Lámpara LED Escritorio,Hogar,2,70.58,44.00
+2026-02-05,Teclado Compacto,Tecnología,4,87.67,52.50
+2026-03-22,Soporte Laptop,Accesorios,8,53.46,31.00
+2026-03-28,Soporte Laptop,Accesorios,3,56.54,31.00
+2026-05-03,Termo Acero 500ml,Hogar,8,41.82,21.00
+2026-05-11,Lámpara LED Escritorio,Hogar,6,73.61,44.00
+2026-01-07,Lapicero Gel Azul,Papelería,7,3.60,1.40
+2026-01-03,Lámpara LED Escritorio,Hogar,5,73.95,44.00
+fecha-invalida,Cuaderno A4 Rayado,Papelería,8,12.30,7.20
+2026-03-07,Lapicero Gel Azul,Papelería,7,0.00,1.40
+2026-01-09,Lámpara LED Escritorio,Hogar,8,71.52,44.00
+2026-02-26,Teclado Compacto,Tecnología,7,82.54,52.50
+2026-05-04,Soporte Laptop,Accesorios,2,54.54,31.00
+2026-01-23,Lapicero Gel Azul,Papelería,7,3.65,1.40
+2026-06-28,Teclado Compacto,Tecnología,8,86.89,52.50
+2026-02-05,Mochila Urbana,Accesorios,3,107.96,68.00
+2026-02-15,Lámpara LED Escritorio,Hogar,1,71.44,44.00
+2026-01-10,Mochila Urbana,Accesorios,3,111.38,68.00
+2026-01-04,Cuaderno A4 Rayado,Papelería,8,12.18,7.20
+2026-06-17,Termo Acero 500ml,Hogar,7,39.19,21.00
+2026-03-04,Mochila Urbana,Accesorios,3,108.14,68.00
+2026-05-17,Cable HDMI 2m,Accesorios,1,21.71,10.50
+2026-05-20, Resaltador Pastel,Papelería,3,4.58,2.10
+2026-06-11,Soporte Laptop,Accesorios,4,54.71,31.00
+2026-01-10,Cuaderno A4 Rayado,Papelería,2,12.95,7.20
+2026-02-09,Lapicero Gel Azul,Papelería,2,3.49,1.40
+2026-01-21,Cuaderno A4 Rayado,Papelería,1,13.12,7.20
+2026-02-18,Mouse Inalámbrico,Tecnología,4,48.69,29.00
+2026-05-27,Teclado Compacto,Tecnología,1,88.43,52.50
+2026-03-05,Soporte Laptop,Accesorios,4,54.99,31.00
+2026-05-17,Mouse Inalámbrico,Tecnología,1,46.60,29.00
+2026-06-02,Teclado Compacto,Tecnología,2,85.46,52.50
+2026-03-25,Teclado Compacto,Tecnología,8,84.65,52.50
+2026-02-28,Termo Acero 500ml,Hogar,7,41.51,21.00
+2026-03-17,  Resaltador Pastel  , Papelería ,4,4.76,2.10
+2026-06-07,Soporte Laptop,Accesorios,2,51.53,31.00
+2026-05-26,Cuaderno A4 Rayado,Papelería,8,12.23,7.20
+2026-01-15,Cuaderno A4 Rayado,Papelería,6,11.89,7.20
+2026-06-02,Mochila Urbana,Accesorios,3,inf,68.00
+2026-02-05,Lámpara LED Escritorio,Hogar,5,72.49,44.00
+2026-05-19,Lámpara LED Escritorio,Hogar,5,72.87,44.00
+2026-01-07,Cable HDMI 2m,Accesorios,8,21.93,10.50
+2026-01-08,Mouse Inalámbrico,Tecnología,4,49.25,29.00
+2026-01-30,Resaltador Pastel,Papelería,5,5.02,2.10
+2026-06-16,Soporte Laptop,Accesorios,8,53.56,31.00
+2026-03-03,Cable HDMI 2m,Accesorios,1,22.50,10.50
+2026-02-19,Cuaderno A4 Rayado,Papelería  ,4,13.07,7.20
+2026-06-19,Audífonos USB-C,Tecnología,6,64.99,38.00
+2026-03-25,Cuaderno A4 Rayado,Papelería,5,12.86,7.20
+2026-01-31,Cuaderno A4 Rayado,Papelería,2,12.51,7.20
+2026-03-15,Termo Acero 500ml,Hogar,6,38.18,21.00
+2026-02-04,Lámpara LED Escritorio,Hogar,1,72.00,44.00
+2026-02-28,Mochila Urbana,Accesorios,7,105.72,68.00
+2026-05-29,Termo Acero 500ml,Hogar,4,40.94,21.00
+2026-01-19,Termo Acero 500ml,Hogar,3,41.46,21.00
+2026-06-31,Audífonos USB-C,Tecnología,-2,-10.00,38.00
+2026-06-06,Mouse Inalámbrico,Tecnología,1,47.17,29.00
+2026-01-30,Mochila Urbana,Accesorios,3,105.72,68.00
+2026-06-14,Lámpara LED Escritorio,Hogar,4,77.59,44.00
+2026-01-09,Teclado Compacto,Tecnología,8,89.12,52.50
+2026-01-04,Cable HDMI 2m,Accesorios,2,21.66,10.50
+2026-01-01,Teclado Compacto,Tecnología,7,88.34,52.50
+2026-02-12,Cable HDMI 2m,Accesorios,3,20.98,10.50
+2026-01-02,Resaltador Pastel,Papelería,5,4.71,2.10
+2026-03-05,Teclado Compacto,Tecnología,7,88.37,52.50
+2026-02-06,Lapicero Gel Azul,Papelería,4,3.55,1.40
+2026-02-27,Mouse Inalámbrico,Tecnología,1,48.73,29.00
+2026-03-28,  Soporte Laptop  ,Accesorios,3,56.54,31.00
+2026-03-08,Mouse Inalámbrico,Tecnología,6,49.51,29.00
+2026-01-27,Teclado Compacto,Tecnología,4,86.22,52.50
+2026-01-16,Lámpara LED Escritorio,Hogar,4,77.66,44.00
+2026-03-17,Termo Acero 500ml,Hogar,4,39.22,21.00
+2026-03-10,Audífonos USB-C,Tecnología,1,64.28,38.00
+2026-03-13,Lapicero Gel Azul,Papelería,5,3.40,1.40
+2026-01-18,Lámpara LED Escritorio,Hogar,1,71.74,44.00
+2026-03-08,Mochila Urbana,Accesorios,5,-15.50,68.00
+2026-06-10,Termo Acero 500ml,Hogar,6,38.73,21.00
+2026-02-13,Mouse Inalámbrico,Tecnología,3,45.90,29.00
+2026-06-23,Audífonos USB-C,Tecnología,3,62.08,38.00
+2026-02-14,Termo Acero 500ml,Hogar,3,41.27,21.00
+2026-03-19,Resaltador Pastel,Papelería,3,4.58,2.10
+2026-01-15,Teclado Compacto,Tecnología,6,85.27,52.50
+2026-05-14,Termo Acero 500ml,Hogar,5,39.49,21.00
+2026-03-31,  Cuaderno A4 Rayado  ,Papelería,6,11.99,7.20
+2026-03-28,Cable HDMI 2m,Accesorios,5,21.18,10.50
+2026-03-31,Resaltador Pastel,Papelería,1,4.57,2.10
+2026-01-26,Lámpara LED Escritorio,Hogar,5,71.05,44.00
+2026-03-22,Cuaderno A4 Rayado,Papelería,1,12.98,7.20
+2026-02-06,Cable HDMI 2m,Accesorios,6,21.19,10.50
+2026-03-16,Lámpara LED Escritorio,Hogar,6,70.83,44.00
+2026-01-13,Cable HDMI 2m,Accesorios,1,21.88,10.50
+2026-03-06,Teclado Compacto,Tecnología,2,84.34,52.50
+2026-06-03,Audífonos USB-C,Tecnología,4,61.51,38.00
+2026-06-24,Mouse Inalámbrico,Tecnología,8,46.21,29.00
+2026-01-24,Cuaderno A4 Rayado,Papelería,2,12.79,7.20
+2026-03-17,Mochila Urbana,Accesorios,7,111.28,68.00
+2026-02-14,Audífonos USB-C,Tecnología,7,59.41,38.00
+2026-06-10,Audífonos USB-C,Tecnología,4,60.56,38.00
+2026-02-04,Cable HDMI 2m,Accesorios,3,21.09,10.50
+2026-05-25,Audífonos USB-C,Tecnología,6,64.87,38.00
+2026-01-16,Mochila Urbana,Accesorios,4,104.96,68.00
+2026-06-04,Cable HDMI 2m,Accesorios,2,22.55,10.50
+2026-02-21,Soporte Laptop,Accesorios,6,55.12,31.00
+2026-01-15,Mouse Inalámbrico,Tecnología,2,50.17,29.00
+2026-01-09,Cable HDMI 2m,Accesorios,4,22.83,10.50
+2026-01-27,Resaltador Pastel,Papelería,2,4.90,2.10
+2026-01-23,Termo Acero 500ml,Hogar,7,40.76,21.00
+2026-01-09T08:00:00,Lapicero Gel Azul,Papelería,7,3.53,1.40
+2026-01-09,Lapicero Gel Azul,Papelería,2,3.63,1.40
+2026-03-05,Mouse Inalámbrico,Tecnología,8,45.94,29.00
+2026-06-04,Mochila Urbana,Accesorios,5,113.70,68.00
+2026-01-01,Mouse Inalámbrico,Tecnología,6,45.77,29.00
+2026-03-28,Resaltador Pastel,Papelería,6,4.70,2.10
+,Resaltador Pastel,Papelería,8,5.03,2.10
+2026-05-27,Audífonos USB-C,Tecnología,7,64.95,38.00
+2026-01-01,Soporte Laptop,Accesorios,3,56.02,31.00
+2026-05-17,Mouse Inalámbrico,Tecnología,0,48.02,29.00
+2026-03-12,Mochila Urbana,Accesorios,7,110.98,68.00
+2026-02-30,Cable HDMI 2m,Accesorios,4,21.17,10.50
+2026-03-20,Mochila Urbana,Accesorios,1,105.77,68.00
+2026-03-28,Resaltador Pastel,Papelería,8,4.63,2.10
+2026-05-27,Teclado Compacto,Tecnología,7,83.71,52.50
+2026-01-18,Mochila Urbana,Accesorios,4,112.53,68.00
+2026-01-06,Lapicero Gel Azul,Papelería,1,3.44,1.40
+2026-02-28,Teclado Compacto,Tecnología,6,80.95,52.50
+2026-06-18,Lapicero Gel Azul,Papelería,4,3.40,1.40
+2026-03-08,Lapicero Gel Azul,Papelería,1,3.54,1.40
+2026-02-16,Cable HDMI 2m,Accesorios,2,22.89,10.50
+2026-06-06,Mochila Urbana,Accesorios,2,112.44,68.00
+2026-03-09,Lámpara LED Escritorio,Hogar,3,77.44,44.00
+2026-02-30,Resaltador Pastel,Papelería,1,4.75,2.10
+2026-05-22,  Audífonos USB-C  ,Tecnología,1,59.86,38.00
+2026-03-15,Mochila Urbana,Accesorios,5,104.94,68.00
+2026-06-31,Lámpara LED Escritorio,Hogar,-2,-10.00,44.00
+2026-05-24,Cable HDMI 2m,Accesorios,6,21.80,10.50
+2026-01-11,Teclado Compacto,Tecnología,1,84.16,52.50
+2026-05-20,Mouse Inalámbrico,Tecnología,7,49.34,29.00
+2026-01-03,Mouse Inalámbrico,Tecnología,2,47.35,29.00
+2026-03-13,Mouse Inalámbrico,Tecnología,2,50.13,29.00
+2026-03-09,Audífonos USB-C,Tecnología,6,64.82,38.00
+2026-01-12,Cable HDMI 2m,Accesorios,2,22.37,10.50
+2026-06-16,Teclado Compacto,Tecnología,3,84.99,52.50
+2026-01-31,Mochila Urbana,Accesorios,6,115.41,68.00
+2026-06-05,Resaltador Pastel,Papelería,7,4.71,2.10
+2026-02-09,Mochila Urbana,Accesorios,2,106.67,68.00
+2026-02-13,Lapicero Gel Azul,Papelería,2,3.34,1.40
+2026-03-05,,Tecnología,4,85.40,52.50
+2026-01-15,Mochila Urbana,Accesorios,2,114.29,68.00
+2026-06-01,Cuaderno A4 Rayado,Papelería,1,12.60,7.20
+2026-05-23,Lapicero Gel Azul,Papelería,3,3.56,1.40
+2026-05-13,Lapicero Gel Azul,Papelería,2,3.50,1.40
+2026-06-13,Soporte Laptop,Accesorios,8,54.58,31.00
+2026-01-26,Resaltador Pastel,Papelería,7,4.92,2.10
+2026-05-27,Cuaderno A4 Rayado,Papelería,5,12.61,7.20
+2026-05-22,Teclado Compacto,Tecnología,7,83.39,52.50
+2026-05-16,Audífonos USB-C,Tecnología,2,59.67,38.00
+2026-01-24,Lámpara LED Escritorio,Hogar,6,76.37,44.00
+2026-01-26,Mouse Inalámbrico,Tecnología,4,49.24,29.00
+2026-06-12,Soporte Laptop,Accesorios,4,52.73,-inf
+2026-03-21,Mochila Urbana,Accesorios,6,108.32,68.00
+2026-02-13,Termo Acero 500ml,Hogar,8,41.06,21.00
+2026-06-29, Mochila Urbana,Accesorios,1,113.11,68.00
+2026-06-15,Termo Acero 500ml,Hogar,4,39.10,21.00
+2026-03-14,Termo Acero 500ml,Hogar,2,41.59,21.00
+2026-05-18,Lámpara LED Escritorio,Hogar,4,71.89,44.00
+2026-01-24,Mouse Inalámbrico,Tecnología,7,50.30,29.00
+2026-01-27,Cuaderno A4 Rayado,Papelería,3,12.87,7.20
+2026-02-05,Cuaderno A4 Rayado,Papelería,2,11.94,7.20
+2026-03-15,Lapicero Gel Azul,Papelería,8,3.61,1.40
+2026-06-28,Audífonos USB-C,Tecnología,1,61.37,38.00
+2026-05-10,Lapicero Gel Azul,Papelería,2.0,3.61,1.40
+2026-02-28,Soporte Laptop,Accesorios,8,56.19,0.00
+2026-02-19,Mochila Urbana,Accesorios,2,112.60,68.00
+2026-03-21,Mouse Inalámbrico,Tecnología,5,48.97,29.00
+2026-06-17,Cable HDMI 2m,Accesorios,7,21.20,10.50
+2026-05-23,Cuaderno A4 Rayado,Papelería,5,11.99,7.20
+2026-02-19,Mochila Urbana,Accesorios,2,107.62,68.00
+2026-05-15,Resaltador Pastel,Papelería,8,4.90,2.10
+2026-03-10,Audífonos USB-C,Tecnología,4,24.70,38.00
+2026-02-08,Mochila Urbana,Accesorios,4,111.54,68.00
+2026-06-07,Audífonos USB-C,Tecnología,7,65.09,38.00
+2026-01-02,Cuaderno A4 Rayado,Papelería,4,12.84,7.20
+2026-05-31,Audífonos USB-C,Tecnología,7,61.27,38.00
+2026-05-29,Audífonos USB-C,Tecnología,4,62.74,38.00
+2026-03-08,Termo Acero 500ml,Hogar,1,40.90,21.00
+2026-02-29,Resaltador Pastel,Papelería,0,-10.00,2.10
+2026-06-08,Cable HDMI 2m,Accesorios,3,21.16,10.50
+2026-02-24,Cuaderno A4 Rayado,Papelería,5,12.56,7.20
+2026-05-06,Mochila Urbana,Accesorios,3,104.71,68.00
+2026-02-08,Lámpara LED Escritorio,Hogar,-4,72.08,44.00
+2026-06-02,Lámpara LED Escritorio,Hogar,7,72.03,44.00
+2026-06-08,Teclado Compacto,Tecnología,3,88.71,52.50
+2026-02-07,Audífonos USB-C,Tecnología,2,61.85,38.00
+2026-01-02,Mochila Urbana,Accesorios,5,109.26,68.00
+2026-01-22,Audífonos USB-C,Tecnología,3,60.00,38.00
+2026-05-11,Termo Acero 500ml,Hogar,6,40.90,21.00
+2026-06-17,Lámpara LED Escritorio,Hogar,8,71.80,44.00
+2026-06-02,Cable HDMI 2m,Accesorios,5,23.09,10.50
+2026-02-29,Cuaderno A4 Rayado,Papelería,0,-10.00,7.20
+2026-02-18,Lapicero Gel Azul,Papelería,8,3.45,1.40
+2026-01-23,Teclado Compacto,Tecnología,4,85.53,52.50
+2026-02-01,Lapicero Gel Azul,Papelería,3,3.57,1.40
+2026-01-23,Soporte Laptop,Accesorios,4,54.09,31.00
+2026-01-03,Termo Acero 500ml,Hogar,2,38.75,21.00
+2026-06-14,Cuaderno A4 Rayado,Papelería,2,11.96,7.20
+2026-06-04,Soporte Laptop,Accesorios,8,52.31,31.00
+2026-06-16,Resaltador Pastel,Papelería,7,4.56,2.10
+2026-02-15,Cable HDMI 2m,Accesorios,3,22.90,10.50
+2026-05-03,Resaltador Pastel,Papelería,4,4.60,2.10
+2026-06-07,Termo Acero 500ml,Hogar,2,41.80,21.00
+2026-02-23,Lámpara LED Escritorio,Hogar,5,71.56,gratis
+2026-02-04,Cuaderno A4 Rayado,Papelería,3,11.94,7.20
+2026-06-23,Audífonos USB-C,Tecnología,8,0.00,38.00
+2026-05-11,Termo Acero 500ml,Hogar,2,41.58,21.00
+2026-06-14,Lámpara LED Escritorio,Hogar,7,70.60,44.00
+2026-06-18,Mochila Urbana,Accesorios,7,106.56,68.00
+2026-02-26,Cable HDMI 2m,Accesorios,8,21.17,10.50
+2026-03-14,Mochila Urbana,Accesorios,8,106.06,68.00
+2026-02-19,Audífonos USB-C,Tecnología,3,63.69,38.00
+2026-03-12,Cable HDMI 2m,Accesorios,2,21.71,10.50
+2026-05-04,Cable HDMI 2m,Accesorios,7,20.94,10.50
+2026-02-18,Resaltador Pastel,Papelería,3,4.83,2.10
+2026-06-12,Lámpara LED Escritorio,Hogar,1,77.30,44.00
+2026-06-14,Mouse Inalámbrico,Tecnología,5,49.72,29.00
+2026-06-12,Audífonos USB-C,Tecnología,4,64.92,38.00
+2026-01-06,Cable HDMI 2m,Accesorios,4,21.81,10.50
+2026-05-11,Teclado Compacto,Tecnología,5,82.04,-8.00
+2026-03-07,Soporte Laptop,Accesorios,4,53.29,31.00
+2026-01-11,Soporte Laptop,Accesorios,7,56.42,31.00
+2026-03-14,Cable HDMI 2m,Accesorios,4,23.02,10.50
+2026-05-21,Lámpara LED Escritorio,Hogar,6,74.67,44.00
+2026-02-25,Lapicero Gel Azul,Papelería,3,3.59,1.40
+2026-01-16,Resaltador Pastel,Papelería,6,4.94,2.10
+2026-05-16,  Resaltador Pastel  , Papelería ,1,4.98,2.10
+2026-01-24,Cable HDMI 2m,Accesorios,2,22.78,10.50
+2026-05-26,Resaltador Pastel,Papelería,2,4.81,2.10
+2026-03-20,Audífonos USB-C,Tecnología,1,64.19,38.00
+2026-06-20,Soporte Laptop,Accesorios,2,52.40,31.00
+2026-01-29,  Termo Acero 500ml  ,Hogar,4,39.38,21.00
+2026-05-04,Mouse Inalámbrico,Tecnología  ,3,48.73,29.00
+2026-02-23,Lámpara LED Escritorio,Hogar,7,75.13,44.00
+2026-01-27,Cuaderno A4 Rayado,Papelería,1,12.80,7.20
+2026-02-12,Mouse Inalámbrico,Tecnología,4,46.63,29.00
+2026-05-16,,Accesorios,4,22.95,10.50
+2026-01-18,Resaltador Pastel,Papelería,7,4.65,2.10
+2026-02-03,Soporte Laptop,Accesorios,4,56.63,31.00
+2026-05-04,Lapicero Gel Azul,Papelería,1,3.65,1.40
+2026-02-14,Soporte Laptop,Accesorios,7,52.35,31.00
+2026-01-14,Resaltador Pastel,Papelería,6,4.88,2.10
+2026-02-19,Resaltador Pastel,Papelería,3,4.85,2.10
+2026-03-29,Mochila Urbana,Accesorios,2,44.20,68.00
+2026-02-13,Lámpara LED Escritorio,Hogar,7,74.99,44.00
+2026-01-27,Soporte Laptop,Accesorios,1,20.15,31.00
+2026-02-10,Cuaderno A4 Rayado,Papelería,3,12.18,7.20
+2026-02-23,Resaltador Pastel,Papelería,5,4.65,2.10
+2026-01-27,Audífonos USB-C,Tecnología,6,62.81,38.00
+2026-02-22,Mouse Inalámbrico,Tecnología  ,1,48.49,29.00
+2026-06-23,Soporte Laptop,Accesorios,7,51.72,31.00
+2026-01-20,Mochila Urbana,Accesorios,5,113.02,68.00
+2026-06-14,Soporte Laptop,Accesorios,7,52.89,31.00
+2026-03-07,Lámpara LED Escritorio,Hogar,6,74.60,44.00
+2026-05-26,Mouse Inalámbrico,Tecnología,4,46.65,29.00
+2026-03-21,Teclado Compacto,Tecnología,8,81.44,52.50
+2026-01-11,Cuaderno A4 Rayado,Papelería,8,12.89,7.20
+2026-06-19,Audífonos USB-C,Tecnología,7,59.72,38.00
+2026-05-21,Mochila Urbana,Accesorios,1,113.16,68.00
+2026-02-02,Resaltador Pastel,Papelería,8,4.95,2.10
+2026-06-27,Mouse Inalámbrico,Tecnología,5,48.21,29.00
+2026-05-10,Lámpara LED Escritorio,Hogar,3,77.35,44.00
+2026-03-26,Cuaderno A4 Rayado,Papelería,1,12.04,7.20
+2026-02-19,Cuaderno A4 Rayado,Papelería,4,13.07,7.20
+2026-02-13,Lapicero Gel Azul,Papelería,8,3.44,1.40
+2026-03-01,Mochila Urbana,Accesorios,2,107.04,68.00
+2026-05-28,Termo Acero 500ml,Hogar,3,39.92,21.00
+2026-02-01,Mouse Inalámbrico,Tecnología,1,45.85,29.00
+2026-03-05, Lapicero Gel Azul,Papelería,1,3.43,1.40
+2026-03-04,Lámpara LED Escritorio,Hogar,3,74.39,44.00
+2026-02-22,Audífonos USB-C,Tecnología,6,62.42,38.00
+2026-03-12,Mochila Urbana,Accesorios,7,112.99,68.00
+2026-06-25,Termo Acero 500ml,Hogar,6,38.85,21.00
+2026-06-27,Lámpara LED Escritorio,Hogar,4,75.12,44.00
+2026-02-17,Lámpara LED Escritorio,Hogar,7,73.94,44.00
+2026-03-26,Cable HDMI 2m,Accesorios,3,22.73,10.50
+2026-05-21,Cuaderno A4 Rayado,Papelería,2,12.99,7.20
+2026-03-02,Mochila Urbana,Accesorios,3,114.73,68.00
+2026-05-20,Resaltador Pastel,Papelería,1,4.64,2.10
+2026-02-02,Cuaderno A4 Rayado,Papelería,0,12.21,7.20
+2026-02-07,Resaltador Pastel,Papelería,4,4.95,2.10
+2026-06-26,Audífonos USB-C,Tecnología,2,63.69,38.00
+2026-02-26,Lapicero Gel Azul,Papelería,4,3.47,1.40
+2026-01-25,Lámpara LED Escritorio,Hogar,3,77.48,-inf
+2026-02-23,Soporte Laptop,Accesorios,2,52.25,31.00
+2026-01-22,Resaltador Pastel,Papelería,1,4.98,2.10
+2026-06-19,Soporte Laptop,Accesorios,4,53.63,31.00
+2026-01-14,Soporte Laptop,Accesorios,7,52.25,31.00
+2026-03-30,Mochila Urbana,Accesorios,1,108.86,68.00
+2026-05-28,Audífonos USB-C,Tecnología,1,61.38,38.00
+2026-03-13,Cuaderno A4 Rayado,Papelería,5,12.64,0.00
+2026-02-13,Teclado Compacto,Tecnología,1,82.64,52.50
+2026-06-26,Lapicero Gel Azul,Papelería,3,3.56,1.40
+2026-06-06,Lapicero Gel Azul,Papelería,3,3.64,1.40
+2026-03-20,Soporte Laptop,Accesorios,5,51.81,31.00
+2026-05-23,Soporte Laptop,Accesorios,5,20.15,31.00
+15/03/2026,Teclado Compacto,Tecnología,3,83.77,52.50
+2026-01-19,Soporte Laptop,Accesorios,4,52.96,31.00
+2026-03-15,Mochila Urbana,Accesorios,1,104.67,68.00
+2026-05-19,Lámpara LED Escritorio,Hogar,4,74.21,44.00
+2026-06-18,Mochila Urbana,Accesorios,3,109.46,68.00
+2026-01-24,Lámpara LED Escritorio,Hogar,-4,76.03,44.00
+2026-03-31,Mouse Inalámbrico,Tecnología,6,45.61,29.00
+2026-03-02,Termo Acero 500ml,Hogar,4,41.64,21.00
+2026-03-20,  Termo Acero 500ml  , Hogar ,3,41.05,21.00
+2026-03-18,Cuaderno A4 Rayado,Papelería,7,12.67,7.20
+2026-01-25,Cuaderno A4 Rayado,Papelería,8,12.98,7.20
+2026-03-29,Termo Acero 500ml,Hogar,2,38.40,21.00
+2026-02-23,Audífonos USB-C,Tecnología,8,61.41,38.00
+2026-01-15,Lámpara LED Escritorio,Hogar,7,75.94,44.00
+2026-03-22,Mouse Inalámbrico,Tecnología,6,48.84,29.00
+2026-05-15,Lámpara LED Escritorio,Hogar,8,76.07,44.00
+2026-05-08,Mochila Urbana,Accesorios,3,106.19,68.00
+2026-05-24,Teclado Compacto,Tecnología,3,81.55,52.50
+2026-03-05,Lámpara LED Escritorio,Hogar,5,71.89,44.00
+2026-06-16,Lámpara LED Escritorio,   ,8,72.22,44.00
+2026-06-25,Audífonos USB-C,Tecnología,8,62.48,38.00
+2026-03-15,Audífonos USB-C,Tecnología,6,63.74,38.00
+2026-06-16,Cable HDMI 2m,Accesorios,8,22.93,10.50
+2026-03-25,Mouse Inalámbrico,Tecnología,2,48.15,29.00
+2026-01-12,Lámpara LED Escritorio,Hogar,4,70.66,44.00
+2026-03-02,Teclado Compacto,Tecnología,6,80.98,52.50
+2026-03-04,Mochila Urbana,Accesorios,4,110.93,68.00
+2026-01-22,Cable HDMI 2m,Accesorios,1,21.51,10.50
+2026-06-20,Mochila Urbana,Accesorios,4,110.58,68.00
+2026-02-14,Soporte Laptop,Accesorios,4,56.28,31.00
+2026-01-18,Audífonos USB-C,Tecnología,4,60.30,38.00
+2026-03-11,Lámpara LED Escritorio,Hogar,6,77.46,44.00
+2026-01-08,Resaltador Pastel,Papelería,1,4.85,2.10
+2026-05-22,Audífonos USB-C,Tecnología,1,59.86,38.00
+2026-01-09,Soporte Laptop,Accesorios,,53.72,31.00
+,Lámpara LED Escritorio,Hogar,3,74.03,44.00
+2026-03-29,Mouse Inalámbrico,Tecnología,4,47.05,29.00
+2026-01-11,Lapicero Gel Azul,Papelería,5,3.50,1.40
+2026-05-18,Resaltador Pastel,Papelería,3,4.62,2.10
+2026-06-13,Mochila Urbana,Accesorios,3,108.58,68.00
+2026-02-18,Audífonos USB-C,Tecnología,6,61.58,38.00
+2026-05-02,Mochila Urbana,Accesorios,3,106.97,68.00
+2026-06-16,Soporte Laptop,Accesorios,4,52.17,31.00
+2026-06-30,Cuaderno A4 Rayado,Papelería,tres,11.99,7.20
+2026-05-23,Mouse Inalámbrico,Tecnología,1,46.03,29.00
+2026-01-01,Mochila Urbana,   ,3,115.36,68.00
+2026-01-04,Lámpara LED Escritorio,Hogar,3,73.39,44.00
+2026-06-12,Teclado Compacto,Tecnología,5,86.54,52.50
+2026-01-12,Mouse Inalámbrico,Tecnología  ,4,49.49,29.00
+2026-03-17,Teclado Compacto,Tecnología,8,86.18,52.50
+2026-06-29,Cable HDMI 2m,Accesorios,5,21.46,10.50
+2026-06-26,Audífonos USB-C,Tecnología,1,61.06,38.00
+2026-02-15,Teclado Compacto,Tecnología,7,,52.50
+2026-05-04,Lapicero Gel Azul,Papelería,5,3.59,1.40
+2026-03-19,Mouse Inalámbrico,Tecnología,5,48.03,29.00
+2026-03-15,Mouse Inalámbrico,Tecnología,3,50.01,29.00
+2026-03-28,Cable HDMI 2m,Accesorios,8,22.25,10.50
+2026-02-01,Audífonos USB-C,Tecnología,5,61.62,38.00
+2026-02-15,Lámpara LED Escritorio,Hogar,1,76.19,44.00
+2026-06-04,Lámpara LED Escritorio,Hogar,6,76.34,44.00
+2026-02-07,Lámpara LED Escritorio,Hogar,3,76.94,44.00
+2026-01-24,Resaltador Pastel,Papelería,8,4.80,2.10
+2026-06-14,Soporte Laptop,Accesorios,7,52.94,31.00
+2026-02-08,Audífonos USB-C,Tecnología,7,64.36,38.00
+2026-05-30,Resaltador Pastel,Papelería,2,4.59,2.10
+2026-01-20,Teclado Compacto,Tecnología,1,82.74,52.50
+2026-06-05,Teclado Compacto,Tecnología,5,86.05,52.50
+2026-02-28,Lámpara LED Escritorio,Hogar,5,71.34,44.00
+2026-02-07,Lámpara LED Escritorio,Hogar,4,75.36,44.00
+2026-02-11,Audífonos USB-C,Tecnología,4,61.30,38.00
+2026-05-21,Audífonos USB-C,Tecnología  ,2,59.45,38.00
+2026-05-05,Lapicero Gel Azul,Papelería,6,3.36,1.40
+2026-01-12,Lámpara LED Escritorio,Hogar,8,28.60,44.00
+2026-05-05,Mouse Inalámbrico,Tecnología,4,47.49,29.00
+2026-06-27,Mouse Inalámbrico,Tecnología,5,48.51,29.00
+2026-01-24,Soporte Laptop,Accesorios,7,56.31,31.00
+2026-02-20,Cable HDMI 2m,Accesorios,7,22.68,10.50
+2026-02-14,Mouse Inalámbrico,Tecnología,3,46.45,29.00
+2026-03-25,Mochila Urbana,Accesorios,7,108.00,68.00
+2026-02-29,Mochila Urbana,Accesorios,0,-10.00,68.00
+2026-02-20,Audífonos USB-C,Tecnología,5,62.00,38.00
+2026-05-09,Mochila Urbana,Accesorios,8,112.89,68.00
+2026-01-27,Lámpara LED Escritorio,Hogar,7,28.60,44.00
+2026-02-01,Soporte Laptop,Accesorios,6,51.66,31.00
+2026-02-14,Soporte Laptop,Accesorios,7,52.35,31.00
+2026-02-02,Lámpara LED Escritorio,Hogar,8,71.06,44.00
+2026-05-04,Resaltador Pastel,Papelería,3,4.63,2.10
+2026-02-22,Cable HDMI 2m,Accesorios,8,21.73,10.50
+2026-06-19,Mochila Urbana,Accesorios,2,113.31,68.00
+2026-01-04,Lámpara LED Escritorio,Hogar,8,73.07,44.00
+2026-01-11,Cable HDMI 2m,Accesorios,6,21.29,10.50
+2026-02-19,Lapicero Gel Azul,Papelería,4,3.34,1.40
+2026-01-02,Cuaderno A4 Rayado,Papelería,4,12.20,7.20
+2026-01-31,Resaltador Pastel,Papelería,1,4.59,2.10
+2026-01-12,Lámpara LED Escritorio,Hogar,5,77.59,44.00
+2026-05-21,Mouse Inalámbrico,Tecnología,5,46.12,29.00
+2026-02-16,Termo Acero 500ml,Hogar,8,38.56,21.00
+2026-02-22,Audífonos USB-C,Tecnología,8,60.77,38.00
+2026-06-13,Lámpara LED Escritorio,Hogar,5,73.74,44.00
+2026-02-21,Audífonos USB-C,Tecnología,6,60.69,38.00
+2026-05-31,Mochila Urbana,Accesorios,8,115.33,68.00
+2026-05-27,Lapicero Gel Azul,Papelería,5,3.55,1.40
+2026-06-12,Cuaderno A4 Rayado,Papelería,4,12.25,7.20
+2026-05-30,Cuaderno A4 Rayado,Papelería,2,11.94,
+2026-03-07,Cuaderno A4 Rayado,Papelería,6,12.45,7.20
+2026-06-28,Termo Acero 500ml,Hogar,4,41.04,21.00
+2026-06-05,Lámpara LED Escritorio,Hogar,4,71.18,44.00
+2026-05-02,Termo Acero 500ml,Hogar,1,39.44,21.00
+2026-05-28,Mochila Urbana,Accesorios,2,111.09,68.00
+2026-03-05,Termo Acero 500ml,Hogar,1,38.87,21.00
+2026-02-16,Teclado Compacto,Tecnología,4,86.35,52.50
+2026-02-06,Termo Acero 500ml,Hogar,1.5,39.02,21.00
+2026-06-30,Teclado Compacto,Tecnología,5,88.71,52.50
+2026-05-23,Mouse Inalámbrico,Tecnología,8,47.36,29.00
+2026-02-03,Mochila Urbana,Accesorios,5,113.93,-8.00
+2026-01-27,Termo Acero 500ml,Hogar,4,40.45,21.00
+2026-01-29,Cable HDMI 2m,Accesorios,1,21.20,10.50
+2026-01-29,Termo Acero 500ml,Hogar,7,38.70,21.00
+2026-06-20,Lapicero Gel Azul,Papelería,6,3.46,1.40
+2026-03-12,Teclado Compacto,Tecnología,7,88.03,52.50
+2026-05-09,Resaltador Pastel,Papelería,6,4.78,2.10
+2026-05-25,Soporte Laptop,Accesorios,5,55.35,31.00
+2026-05-15,Lámpara LED Escritorio,Hogar,2,28.60,44.00
+2026-01-07,Cable HDMI 2m,Accesorios,8,6.83,10.50
+2026-01-30,Mochila Urbana,Accesorios,2,107.65,68.00
+2026-03-30,Audífonos USB-C,Tecnología,6,62.93,38.00
+2026-05-20,Mochila Urbana,Accesorios,5,107.01,68.00
+2026-03-20,Lámpara LED Escritorio,Hogar,2,73.43,44.00
+2026-01-09,Cable HDMI 2m,Accesorios,5,22.29,10.50
+2026-03-27,Teclado Compacto,Tecnología,4,87.38,52.50
+2026-02-10,Termo Acero 500ml,Hogar,7,39.57,21.00
+2026-06-02,Cuaderno A4 Rayado,Papelería,1,12.93,7.20
+2026-03-05,Mouse Inalámbrico,Tecnología,8,48.00,29.00
+2026-02-22,Audífonos USB-C,Tecnología,3,64.91,38.00
+2026-03-22,Resaltador Pastel,Papelería,3,4.66,2.10
+2026-03-14,Lámpara LED Escritorio,Hogar,2,77.23,44.00
+2026-05-01,Cuaderno A4 Rayado,Papelería,5,12.25,7.20
+2026-05-10 14:30:00,Mouse Inalámbrico,Tecnología,6,47.84,29.00
+2026-01-27,Soporte Laptop,Accesorios,1,52.73,31.00
+2026-01-12,Mochila Urbana,Accesorios,5,109.04,68.00
+2026-01-16,Soporte Laptop,Accesorios,5,54.33,31.00
+2026-01-09,Termo Acero 500ml,Hogar,7,41.25,21.00
+2026-06-31,Resaltador Pastel,Papelería,-2,-10.00,2.10
+2026-01-19,Mochila Urbana,Accesorios,4,115.13,68.00
+2026-06-06,Resaltador Pastel,Papelería,6,4.63,2.10
+2026-01-17,Termo Acero 500ml,Hogar,8,41.47,21.00
+2026-02-18,Cable HDMI 2m,Accesorios,4,21.60,10.50
+2026-05-08,Lapicero Gel Azul,Papelería,7,3.63,1.40
+2026-03-18,Lapicero Gel Azul,Papelería,5,3.44,1.40
+2026-06-01,Cable HDMI 2m,Accesorios,3,21.07,10.50
+2026-03-01,Cable HDMI 2m,Accesorios,2,21.15,10.50
+2026-02-14,Cuaderno A4 Rayado,Papelería,4,13.02,7.20
+2026-03-20,Mouse Inalámbrico,Tecnología,5,47.67,29.00
+2026-03-02,Termo Acero 500ml,Hogar,6,41.25,21.00
+2026-03-19,Termo Acero 500ml,Hogar,6,38.39,21.00
+2026-01-16,Cable HDMI 2m,Accesorios,4,22.04,10.50
+2026-01-19,Cable HDMI 2m,Accesorios,5,21.80,10.50
+2026-06-24,Cuaderno A4 Rayado,Papelería,2,12.26,7.20
+2026-02-09,Lámpara LED Escritorio,Hogar,1,77.47,44.00
+2026-01-28,Mochila Urbana,Accesorios,8,114.10,68.00
+2026-06-09,Lámpara LED Escritorio,Hogar,6,71.26,44.00
+2026-01-12,Teclado Compacto,Tecnología,3,83.69,52.50
+2026-02-29,,Papelería,0,-10.00,1.40
+2026-05-02,Audífonos USB-C,Tecnología,8,61.85,38.00
+2026-05-13,Teclado Compacto,Tecnología,8,88.68,52.50
+2026-03-19,Cuaderno A4 Rayado,Papelería,7,12.07,7.20
+2026-02-24,Termo Acero 500ml,Hogar,8,38.38,21.00
+2026-05-09,Lapicero Gel Azul,Papelería,3,3.47,1.40
+2026-03-31,Cuaderno A4 Rayado,Papelería,3,12.76,7.20
+2026-01-06,Teclado Compacto,Tecnología,2,86.99,52.50
+2026-02-15,Teclado Compacto,Tecnología,8,82.48,52.50
+2026-01-10,Cable HDMI 2m,Accesorios,7,21.49,10.50
+2026-06-02,Soporte Laptop,Accesorios,1,52.24,31.00
+2026-03-27,Cuaderno A4 Rayado,Papelería,7,12.42,7.20
+2026-03-11,Cuaderno A4 Rayado,Papelería,,12.93,7.20
+2026-02-06,Lámpara LED Escritorio,Hogar,7,77.05,44.00
+2026-01-13,Cuaderno A4 Rayado,Papelería,2,12.47,7.20
+2026-13-05,Soporte Laptop,Accesorios,6,52.01,31.00
+2026-01-30,Lámpara LED Escritorio,Hogar,5,73.59,44.00
+2026-05-03,Lapicero Gel Azul,Papelería,5,3.55,1.40
+2026-05-06,  Termo Acero 500ml  ,Hogar,3,39.78,21.00
+2026-03-25,Lapicero Gel Azul,Papelería,4,3.38,1.40
+2026-02-15,Lapicero Gel Azul,Papelería,4,3.34,1.40
+2026-05-31,  Lapicero Gel Azul  , Papelería ,3,3.57,1.40
+2026-05-09,Lámpara LED Escritorio,Hogar,5,73.90,44.00
+2026-03-11,Lámpara LED Escritorio,Hogar,6,77.46,44.00
+2026-05-31,Cuaderno A4 Rayado,Papelería,7,12.37,7.20
+2026-01-09T08:00:00,Audífonos USB-C,Tecnología,2,62.12,38.00
+2026-02-04,Teclado Compacto,Tecnología,5,84.44,52.50
+2026-05-14,Lámpara LED Escritorio,Hogar,3,72.55,44.00
+2026-03-08,Mouse Inalámbrico,Tecnología,7,49.42,29.00
+2026-03-19,Cable HDMI 2m,Accesorios,3,21.47,10.50
+2026-01-18,Lapicero Gel Azul,Papelería,2,3.52,1.40
+2026-05-20,Teclado Compacto,Tecnología,8,85.32,52.50
+2026-05-29,Mouse Inalámbrico,Tecnología,2,45.72,29.00
+2026-03-22,Mouse Inalámbrico,Tecnología,8,49.96,29.00
+2026-02-15,Cable HDMI 2m,Accesorios,4,22.69,10.50
+2026-02-19,Teclado Compacto,Tecnología,inf,81.54,52.50
+2026-01-18,Mochila Urbana,Accesorios,4,106.01,68.00
+2026-05-08,Cuaderno A4 Rayado,Papelería,4,12.42,7.20
+2026-05-05,Lámpara LED Escritorio,Hogar,3,77.06,44.00
+2026-03-07,Lámpara LED Escritorio,Hogar,7,70.48,44.00
+2026-05-25,Lapicero Gel Azul,Papelería,1,-15.50,1.40
+2026-01-17,Lámpara LED Escritorio,Hogar,4,76.79,44.00
+2026-02-24,Lámpara LED Escritorio,Hogar,8,74.41,44.00
+2026-03-14,Lámpara LED Escritorio,Hogar,6,72.84,44.00
+2026-02-16,Teclado Compacto,Tecnología,7,84.84,52.50
+2026-06-28,Mochila Urbana,Accesorios,2,114.54,68.00
+2026-03-17,Audífonos USB-C,Tecnología,2,60.05,38.00
+2026-06-11,Lámpara LED Escritorio,Hogar,2.0,73.15,44.00
+2026-01-27,Resaltador Pastel,Papelería,5,0.00,2.10
+2026-05-24,Mouse Inalámbrico,Tecnología,5,49.84,29.00
+2026-05-25,Mochila Urbana,Accesorios,7,111.63,68.00
+2026-03-22,Lapicero Gel Azul,Papelería,6,3.40,1.40
+2026-03-04,Mochila Urbana,Accesorios,7,113.15,68.00
+2026-05-06,Teclado Compacto,Tecnología,2,81.53,52.50
+2026-05-28,Lapicero Gel Azul,Papelería,6,3.36,1.40
+2026-03-23,Audífonos USB-C,Tecnología,1,59.93,38.00
+2026-05-21,Mouse Inalámbrico,Tecnología,6,48.75,29.00
+2026-03-26,Mochila Urbana,Accesorios,7,107.33,68.00
+2026-01-05,Audífonos USB-C,Tecnología,4,63.31,38.00
+2026-01-23,Lapicero Gel Azul,Papelería,4,3.67,1.40
+2026-06-06,Lámpara LED Escritorio,Hogar,2,77.26,44.00
+2026-03-17,Mouse Inalámbrico,Tecnología,5,47.95,29.00
+2026-01-27,Soporte Laptop,Accesorios,2,55.58,31.00
+2026-06-17,Cable HDMI 2m,Accesorios,1,22.40,10.50
+2026-02-08,Soporte Laptop,Accesorios,4,51.90,31.00
+2026-01-10,Teclado Compacto,Tecnología,5,86.36,52.50
+2026-02-24, Cuaderno A4 Rayado,Papelería,7,12.53,7.20
+2026-06-13,  Cable HDMI 2m  , Accesorios ,5,21.66,10.50
+2026-06-09,Teclado Compacto,Tecnología,7,84.04,52.50
+2026-03-26,Audífonos USB-C,Tecnología,2,59.93,38.00
+2026-05-28,Cable HDMI 2m,Accesorios,6,22.69,10.50
+2026-01-16,Soporte Laptop,Accesorios,2,55.48,31.00
+2026-01-07,Lámpara LED Escritorio,Hogar,1,73.76,44.00
+2026-01-15,Cable HDMI 2m,Accesorios,1,23.06,10.50
+2026-06-03,Audífonos USB-C,Tecnología,4,59.68,38.00
+2026-06-18,Soporte Laptop,Accesorios,2,52.95,31.00
+2026-01-05,Audífonos USB-C,Tecnología,8,nan,38.00
+2026-03-07,Mouse Inalámbrico,Tecnología,3,48.53,29.00
+2026-02-09,Mochila Urbana,Accesorios,5,113.30,68.00
+2026-05-09,Soporte Laptop,Accesorios,3,52.65,31.00
+2026-03-18,Resaltador Pastel,Papelería,8,4.70,2.10
+2026-02-04,Audífonos USB-C,Tecnología,5,59.77,38.00
+2026-05-02,Teclado Compacto,Tecnología,8,88.90,52.50
+2026-06-23,Teclado Compacto,Tecnología,1,88.00,52.50
+2026-01-21,Lámpara LED Escritorio,Hogar,8,74.72,44.00
+2026-01-16,Cuaderno A4 Rayado,Papelería,4,12.25,7.20
+2026-06-27,Cable HDMI 2m,Accesorios,7,21.63,10.50
+2026-06-18,Soporte Laptop,Accesorios,8,52.89,31.00
+2026-03-31,Resaltador Pastel,Papelería,inf,4.92,2.10
+2026-03-08,Teclado Compacto,Tecnología,4,87.02,52.50
+2026-06-20,Lapicero Gel Azul,Papelería,5,3.60,1.40
+2026-02-19,Teclado Compacto,Tecnología,6,84.67,52.50
+2026-05-10,Lapicero Gel Azul,Papelería,5,3.39,1.40
+2026-01-11,Mouse Inalámbrico,Tecnología,2,48.89,29.00
+2026-05-26,Mochila Urbana,Accesorios,3,113.16,68.00
+2026-05-01,Mochila Urbana,Accesorios,7,106.84,68.00
+2026-05-28,Mouse Inalámbrico,Tecnología,4,49.12,29.00
+2026-06-10,Lapicero Gel Azul,Papelería,8,3.65,1.40
+2026-01-25,Cable HDMI 2m,Accesorios,1,21.65,10.50
+2026-05-20,Cable HDMI 2m,Accesorios,4,21.43,10.50
+2026-01-24,Lámpara LED Escritorio,Hogar,8,76.90,44.00
+2026-02-08,Lámpara LED Escritorio,Hogar,2,76.15,44.00
+2026-03-27,Cuaderno A4 Rayado,Papelería,7,12.42,7.20
+2026-01-24,Termo Acero 500ml,Hogar,7,40.43,21.00
+2026-02-14,Lámpara LED Escritorio,Hogar,2,77.54,44.00
+2026-01-10,Teclado Compacto,Tecnología,1,88.54,52.50
+2026-01-03,Cable HDMI 2m,Accesorios,2,21.38,10.50
+2026-03-14,Mochila Urbana,Accesorios,6,113.55,68.00
+2026-05-04,Lapicero Gel Azul,Papelería,8,3.37,1.40
+2026-05-13,Resaltador Pastel,Papelería,6,4.57,2.10
+2026-03-17,Termo Acero 500ml,Hogar,8,40.91,21.00
+2026-06-30,Cable HDMI 2m,Accesorios,4,21.95,10.50
+2026-02-21,Mochila Urbana,Accesorios,1,108.85,68.00
+2026-02-15,Audífonos USB-C,Tecnología,7,64.18,38.00
+2026-06-02,  Teclado Compacto  ,Tecnología,2,85.46,52.50
+2026-06-01,Lámpara LED Escritorio,Hogar,2,72.17,44.00
+2026-03-14,Lámpara LED Escritorio,Hogar,2,75.45,44.00
+2026-03-24,Mouse Inalámbrico,Tecnología,7,48.02,29.00
+2026-02-05,Soporte Laptop,Accesorios,2,52.62,31.00
+fecha-invalida,Mochila Urbana,Accesorios,2,111.24,68.00
+2026-05-10 14:30:00,Teclado Compacto,Tecnología,6,89.19,52.50
+2026-06-27,Lámpara LED Escritorio,Hogar,4,75.62,44.00
+2026-05-24,Cable HDMI 2m,Accesorios,6,22.37,10.50
+2026-13-05,Soporte Laptop,Accesorios,6,52.28,31.00
+2026-02-05,Mouse Inalámbrico,Tecnología,6,49.55,29.00
+2026-06-31,,Papelería,-2,-10.00,7.20
+2026-02-08,Mochila Urbana,Accesorios,4,106.12,68.00
+2026-02-26,Lapicero Gel Azul,Papelería,5,3.38,1.40
+2026-06-17,Teclado Compacto,Tecnología,6,84.75,52.50
+2026-05-28,Audífonos USB-C,Tecnología,7,63.53,38.00
+2026-05-30,Soporte Laptop,Accesorios,5,53.85,31.00
+2026-06-03,Mouse Inalámbrico,Tecnología,6,46.63,29.00
+2026-05-19,Resaltador Pastel,Papelería,8,4.90,2.10
+2026-03-18,Audífonos USB-C,Tecnología,4,61.43,38.00
+2026-05-01,Mouse Inalámbrico,Tecnología,tres,46.03,29.00
+2026-06-05,Cuaderno A4 Rayado,Papelería,1,12.91,7.20
+2026-02-22,Cable HDMI 2m,Accesorios,1,21.85,10.50
+2026-01-08,Lámpara LED Escritorio,Hogar,7,77.30,44.00
+2026-03-05,Audífonos USB-C,Tecnología,2,60.47,38.00
+2026-03-31,Cuaderno A4 Rayado,Papelería,6,11.99,7.20
+2026-03-06,Mochila Urbana,Accesorios,7,104.98,68.00
+2026-05-22,Resaltador Pastel,Papelería,2,4.63,2.10
+2026-02-05,Termo Acero 500ml,Hogar,1,40.28,21.00
+2026-06-14,Teclado Compacto,Tecnología,2,87.98,52.50
+2026-06-18,Soporte Laptop,Accesorios,6,55.53,31.00
+2026-03-25,Resaltador Pastel,Papelería,7,5.00,2.10
+2026-05-03,Resaltador Pastel,Papelería,6,4.69,2.10
+2026-02-01,Mouse Inalámbrico,Tecnología,7,46.40,29.00
+2026-01-15,Cuaderno A4 Rayado,Papelería,1,13.00,7.20
+2026-01-06,Mochila Urbana,Accesorios,1,106.44,68.00
+2026-01-01,Mouse Inalámbrico,Tecnología,1,49.74,29.00
+2026-05-27,Cable HDMI 2m,Accesorios,4,21.95,10.50
+2026-03-17,Cable HDMI 2m,Accesorios,7,21.65,10.50
+2026-01-16,Cable HDMI 2m,Accesorios,2,21.54,10.50
+2026-05-13,Lámpara LED Escritorio,Hogar,2,76.57,44.00
+2026-05-06,Termo Acero 500ml,Hogar,3,39.78,21.00
+2026-01-14,Mochila Urbana,Accesorios,1.5,114.35,68.00
+2026-05-12,Lapicero Gel Azul,Papelería,6,3.39,1.40
+2026-03-23,Soporte Laptop,Accesorios,1,53.15,31.00
+2026-06-20,Resaltador Pastel,Papelería,2,4.96,2.10
+2026-02-23,Cuaderno A4 Rayado,Papelería,7,12.80,7.20
+2026-05-29,Lámpara LED Escritorio,Hogar,7,71.10,44.00
+2026-02-15,Cuaderno A4 Rayado,Papelería,6,12.03,7.20
+2026-01-14,Cable HDMI 2m,Accesorios,2,21.81,10.50
+2026-05-10,Lámpara LED Escritorio,Hogar,8,71.68,
+2026-06-23,Termo Acero 500ml,Hogar,4,38.22,21.00
+2026-01-14,Termo Acero 500ml,Hogar,2,40.51,21.00
+2026-03-06,Cuaderno A4 Rayado,Papelería,3,12.29,7.20
+2026-03-07,Mouse Inalámbrico,Tecnología,2,48.41,29.00
+2026-03-23,Audífonos USB-C,Tecnología,7,59.61,38.00
+2026-01-09,Lámpara LED Escritorio,Hogar,3,74.48,44.00
+2026-03-19,Cable HDMI 2m,Accesorios,6,23.00,10.50
+2026-02-23,Cable HDMI 2m,Accesorios,6,21.60,10.50
+2026-03-11,  Mochila Urbana  , Accesorios ,7,107.64,68.00
+2026-02-13,Mouse Inalámbrico,Tecnología,2,45.68,29.00
+2026-05-04,Mochila Urbana,Accesorios,8,114.73,68.00
+2026-03-22,Lámpara LED Escritorio,Hogar,5,73.73,44.00
+2026-05-09,Mouse Inalámbrico,Tecnología,5,47.45,29.00
+2026-02-04,Lapicero Gel Azul,Papelería,3,3.42,1.40
+2026-03-14,Lapicero Gel Azul,Papelería,1,3.40,1.40
+2026-01-18,Soporte Laptop,Accesorios,4,56.36,31.00
+2026-01-20,Mouse Inalámbrico,Tecnología,8,49.01,29.00
+2026-02-12,Cable HDMI 2m,Accesorios,5,22.90,10.50
+2026-06-30,Lámpara LED Escritorio,Hogar,4,76.78,44.00
+2026-06-05,Cuaderno A4 Rayado,Papelería,4,12.46,7.20
+2026-05-10,Audífonos USB-C,Tecnología,4,64.62,38.00
+2026-03-15,Mouse Inalámbrico,Tecnología,1,50.20,29.00
+2026-03-21,Termo Acero 500ml,Hogar,3,39.08,21.00
+2026-02-07,Mouse Inalámbrico,Tecnología,4,46.79,29.00
+2026-06-02,Mouse Inalámbrico,Tecnología,2,49.95,29.00
+2026-02-05,Termo Acero 500ml,Hogar,5,38.05,21.00
+2026-01-01, Termo Acero 500ml,Hogar,5,40.27,21.00
+2026-01-31,Lapicero Gel Azul,Papelería,7,3.51,1.40
+2026-01-29,Cable HDMI 2m,Accesorios,7,21.88,10.50
+2026-02-16,Audífonos USB-C,Tecnología,6,59.10,38.00
+2026-01-29,Termo Acero 500ml,Hogar,2,40.95,21.00
+2026-03-23,Lapicero Gel Azul,Papelería,7,3.53,1.40
+2026-03-15, Termo Acero 500ml,Hogar,3,38.19,21.00
+2026-05-13,Resaltador Pastel,Papelería,6,4.72,2.10
+2026-01-29,Termo Acero 500ml,Hogar,4,39.38,21.00
+2026-03-05,Resaltador Pastel,Papelería,6,4.83,2.10
+2026-03-08,Audífonos USB-C,Tecnología,3,60.90,38.00
+2026-01-07,Lapicero Gel Azul,Papelería,3,3.39,1.40
+2026-02-13,  Teclado Compacto  , Tecnología ,1,82.86,52.50
+2026-02-28,Mouse Inalámbrico,Tecnología,8,49.20,29.00
+2026-02-26,Cable HDMI 2m,Accesorios,8,20.94,0.00
