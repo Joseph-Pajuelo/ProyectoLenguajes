@@ -1,38 +1,19 @@
-"""Sistema de análisis de ventas y rentabilidad para una tienda."""
+"""Sistema orientado a objetos para análisis de ventas y rentabilidad."""
 
-from ventas.analisis import (
-    analisis_por_categoria,
-    calcular_indicadores,
-    productos_mas_vendidos,
-    ventas_por_mes,
-)
+from ventas.analisis import AnalizadorVentas
 from ventas.carga import CargadorDatos
-from ventas.exportacion import exportar_excel, generar_excel_bytes
-from ventas.limpieza import (
-    COLUMNAS_INCIDENCIAS,
-    COLUMNAS_OBLIGATORIAS,
-    limpiar_datos,
-    resumir_limpieza,
-)
-from ventas.visualizacion import (
-    graficar_categorias,
-    graficar_productos,
-    graficar_ventas_mensuales,
-)
+from ventas.exportacion import ExportadorExcel
+from ventas.gestor import GestorVentas
+from ventas.limpieza import LimpiadorVentas
+from ventas.modelo import Venta
+from ventas.visualizacion import GraficadorVentas
 
 __all__ = [
-    "COLUMNAS_INCIDENCIAS",
-    "COLUMNAS_OBLIGATORIAS",
+    "AnalizadorVentas",
     "CargadorDatos",
-    "analisis_por_categoria",
-    "calcular_indicadores",
-    "exportar_excel",
-    "generar_excel_bytes",
-    "graficar_categorias",
-    "graficar_productos",
-    "graficar_ventas_mensuales",
-    "limpiar_datos",
-    "productos_mas_vendidos",
-    "resumir_limpieza",
-    "ventas_por_mes",
+    "ExportadorExcel",
+    "GestorVentas",
+    "LimpiadorVentas",
+    "Venta",
+    "GraficadorVentas",
 ]

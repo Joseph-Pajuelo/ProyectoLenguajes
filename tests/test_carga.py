@@ -1,4 +1,4 @@
-"""Pruebas unitarias e integradas de carga de CSV."""
+"""Pruebas unitarias de la clase CargadorDatos."""
 
 from pathlib import Path
 
@@ -6,22 +6,7 @@ import pandas as pd
 import pytest
 
 from ventas.carga import CargadorDatos
-from ventas.limpieza import COLUMNAS_OBLIGATORIAS
-
-
-def test_cargador_solo_guarda_ruta_sin_copias_ocultas(tmp_path: Path) -> None:
-    ruta = tmp_path / "ventas.csv"
-    ruta.write_text(
-        "fecha,producto,categoría,cantidad,precio,costo\n2026-01-10,Mouse,Tecnología,2,25.5,15.0\n",
-        encoding="utf-8",
-    )
-
-    cargador = CargadorDatos(ruta)
-    assert cargador.ruta == ruta
-    assert vars(cargador) == {"ruta": ruta}
-
-    _ = cargador.cargar()
-    assert vars(cargador) == {"ruta": ruta}
+from ventas.limpieza import LimpiadorVentas
 
 
 def test_cargador_admite_bom_y_recorta_espacios_encabezados(tmp_path: Path) -> None:
@@ -32,8 +17,8 @@ def test_cargador_admite_bom_y_recorta_espacios_encabezados(tmp_path: Path) -> N
     )
     ruta.write_bytes(b"\xef\xbb\xbf" + contenido.encode("utf-8"))
 
-    df = CargadorDatos(ruta).cargar()
-    assert list(df.columns) == list(COLUMNAS_OBLIGATORIAS)
+    df = CargadorDatos(ruta).cargar_csv()
+    assert list(df.columns) == list(LimpiadorVentas.COLUMNAS_OBLIGATORIAS)
     assert len(df) == 1
 
 
@@ -45,16 +30,29 @@ def test_cargador_informa_y_excluye_columnas_adicionales(tmp_path: Path) -> None
         encoding="utf-8",
     )
 
-    with pytest.warns(UserWarning, match="vendedor.*sucursal"):
-        df = CargadorDatos(ruta).cargar()
+    cargador = CargadorDatos(ruta)
+    df = cargador.cargar_csv()
 
-    assert list(df.columns) == list(COLUMNAS_OBLIGATORIAS)
+    assert list(df.columns) == list(LimpiadorVentas.COLUMNAS_OBLIGATORIAS)
+    assert len(cargador.avisos) == 1
+    assert "vendedor" in cargador.avisos[0] and "sucursal" in cargador.avisos[0]
+
+
+def test_cargador_desde_bytes_valida_y_carga_csv() -> None:
+    datos_bytes = (
+        "fecha,producto,categoría,cantidad,precio,costo\n"
+        "2026-02-01,Mouse,Tecnología,2,25.0,15.0\n"
+    ).encode("utf-8")
+
+    df = CargadorDatos().cargar_desde_bytes(datos_bytes, "subido.csv")
+    assert len(df) == 1
+    assert df.loc[0, "producto"] == "Mouse"
 
 
 def test_cargador_archivo_inexistente_lanza_file_not_found(tmp_path: Path) -> None:
     ruta = tmp_path / "no_existe.csv"
     with pytest.raises(FileNotFoundError, match="no_existe.csv"):
-        CargadorDatos(ruta).cargar()
+        CargadorDatos(ruta).cargar_csv()
 
 
 @pytest.mark.parametrize(
@@ -72,40 +70,35 @@ def test_cargador_archivo_vacio_o_solo_encabezados_lanza_value_error(
     ruta.write_text(contenido, encoding="utf-8")
 
     with pytest.raises(ValueError, match="registros|vacío"):
-        CargadorDatos(ruta).cargar()
+        CargadorDatos(ruta).cargar_csv()
 
 
-def test_cargador_exige_tilde_en_categoria_y_columnas_obligatorias(tmp_path: Path) -> None:
-    ruta = tmp_path / "sin_tilde.csv"
-    ruta.write_text(
+def test_cargador_exige_tilde_en_categoria_y_detecta_repetidos(tmp_path: Path) -> None:
+    ruta_sin_tilde = tmp_path / "sin_tilde.csv"
+    ruta_sin_tilde.write_text(
         "fecha,producto,categoria,cantidad,precio,costo\n2026-01-10,Mouse,Tec,1,10,5\n",
         encoding="utf-8",
     )
-
     with pytest.raises(ValueError, match="categoría"):
-        CargadorDatos(ruta).cargar()
+        CargadorDatos(ruta_sin_tilde).cargar_csv()
 
-
-def test_cargador_detecta_encabezados_repetidos(tmp_path: Path) -> None:
-    ruta = tmp_path / "repetidos.csv"
-    ruta.write_text(
+    ruta_rep = tmp_path / "repetidos.csv"
+    ruta_rep.write_text(
         "fecha,producto,categoría,cantidad,precio, precio ,costo\n"
         "2026-01-10,Mouse,Tecnología,1,10,12,5\n",
         encoding="utf-8",
     )
-
     with pytest.raises(ValueError, match="precio"):
-        CargadorDatos(ruta).cargar()
+        CargadorDatos(ruta_rep).cargar_csv()
 
 
-def test_cargador_codificacion_incompatible_y_csv_mal_formado_encadenan_causa(
-    tmp_path: Path,
-) -> None:
+def test_cargador_codificacion_y_csv_mal_formado_encadenan_causa(tmp_path: Path) -> None:
     ruta_enc = tmp_path / "latin1.csv"
-    ruta_enc.write_bytes("fecha,producto,categoría,cantidad,precio,costo\n2026-01-10,Café,Bebidas,1,5,2\n".encode("latin-1"))
-
+    ruta_enc.write_bytes(
+        "fecha,producto,categoría,cantidad,precio,costo\n2026-01-10,Café,Bebidas,1,5,2\n".encode("latin-1")
+    )
     with pytest.raises(ValueError) as exc_enc:
-        CargadorDatos(ruta_enc).cargar()
+        CargadorDatos(ruta_enc).cargar_csv()
     assert exc_enc.value.__cause__ is not None
 
     ruta_mal = tmp_path / "mal.csv"
@@ -114,7 +107,7 @@ def test_cargador_codificacion_incompatible_y_csv_mal_formado_encadenan_causa(
         encoding="utf-8",
     )
     with pytest.raises(ValueError) as exc_mal:
-        CargadorDatos(ruta_mal).cargar()
+        CargadorDatos(ruta_mal).cargar_csv()
     assert exc_mal.value.__cause__ is not None
 
 
@@ -129,7 +122,7 @@ def test_cargador_permission_error_se_propaga(
 
     monkeypatch.setattr(Path, "open", abrir_denegado)
     with pytest.raises(PermissionError):
-        CargadorDatos(ruta).cargar()
+        CargadorDatos(ruta).cargar_csv()
 
 
 def test_cargar_y_limpiar_integra_limpieza(tmp_path: Path) -> None:
