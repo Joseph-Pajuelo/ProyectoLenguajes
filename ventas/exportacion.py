@@ -58,6 +58,7 @@ class ExportadorExcel:
     ) -> bytes:
         """Genera el reporte Excel en memoria y devuelve sus bytes."""
         indicadores: dict[str, float] = analizador.calcular_indicadores()
+        estadisticas: dict[str, float] = analizador.calcular_estadisticas_avanzadas()
         ventas_mensuales: pd.DataFrame = analizador.ventas_por_mes()
         top_productos: pd.DataFrame = analizador.productos_mas_vendidos(limite=limite_top)
         categorias: pd.DataFrame = analizador.analisis_por_categoria()
@@ -71,6 +72,13 @@ class ExportadorExcel:
                 {"Indicador": "Registros conservados", "Valor": resumen_calidad["registros_conservados"]},
                 {"Indicador": "Registros descartados", "Valor": resumen_calidad["registros_descartados"]},
                 {"Indicador": "Normalizaciones de texto", "Valor": resumen_calidad["normalizaciones"]},
+                {"Indicador": "Margen bruto (%)", "Valor": indicadores["margen_pct"]},
+                {"Indicador": "Ticket promedio (u. m.)", "Valor": estadisticas["ticket_promedio"]},
+                {"Indicador": "Ticket mediana (u. m.)", "Valor": estadisticas["ticket_mediana"]},
+                {"Indicador": "Desviación estándar (u. m.)", "Valor": estadisticas["ticket_desv_std"]},
+                {"Indicador": "Percentil 75 (u. m.)", "Valor": estadisticas["percentil_75"]},
+                {"Indicador": "Ventas rentables", "Valor": estadisticas["ventas_rentables"]},
+                {"Indicador": "Ventas con pérdida", "Valor": estadisticas["ventas_con_perdida"]},
             ]
         )
 
@@ -92,6 +100,10 @@ class ExportadorExcel:
             for fila in range(2, 5):
                 libro["Resumen"].cell(row=fila, column=2).number_format = "#,##0.00"
             for fila in range(5, 9):
+                libro["Resumen"].cell(row=fila, column=2).number_format = "#,##0"
+            for fila in range(9, 14):
+                libro["Resumen"].cell(row=fila, column=2).number_format = "#,##0.00"
+            for fila in range(14, 16):
                 libro["Resumen"].cell(row=fila, column=2).number_format = "#,##0"
 
             self._estilizar_hoja(libro["Ventas por mes"], {"ingresos": "#,##0.00"})

@@ -367,3 +367,8 @@ class LimpiadorVentas:
             "registros_descartados": len(descartados_unicos),
             "normalizaciones": normalizaciones,
         }
+
+
+def limpiar_datos(datos: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Función pura de limpieza compatible con el contrato de la Etapa 1."""
+    return LimpiadorVentas().limpiar(datos)

@@ -1,4 +1,4 @@
-"""Punto de entrada de consola orientado a objetos mediante la clase MenuConsola."""
+"""Punto de entrada de consola multiparadigma (POO + Funcional) mediante MenuConsola."""
 
 from __future__ import annotations
 
@@ -82,6 +82,7 @@ class MenuConsola:
     def mostrar_analisis(self) -> None:
         analizador: AnalizadorVentas = self.gestor.obtener_analizador()
         indicadores: dict[str, float] = analizador.calcular_indicadores()
+        estadisticas: dict[str, float] = analizador.calcular_estadisticas_avanzadas()
         mensual: pd.DataFrame = analizador.ventas_por_mes()
         top_productos: pd.DataFrame = analizador.productos_mas_vendidos(limite=5)
         categorias: pd.DataFrame = analizador.analisis_por_categoria()
@@ -90,6 +91,25 @@ class MenuConsola:
         print(f"Ingresos totales: {indicadores['ingresos_totales']:,.2f} u. m.")
         print(f"Costos totales:   {indicadores['costos_totales']:,.2f} u. m.")
         print(f"Ganancia total:   {indicadores['ganancia_total']:,.2f} u. m.")
+        print(f"Margen bruto:     {indicadores['margen_pct']:,.2f} %")
+
+        print("\n=== Estadísticas descriptivas (NumPy) ===")
+        print(f"Ticket promedio:     {estadisticas['ticket_promedio']:,.2f} u. m.")
+        print(f"Ticket mediana:      {estadisticas['ticket_mediana']:,.2f} u. m.")
+        print(f"Desviación estándar: {estadisticas['ticket_desv_std']:,.2f} u. m.")
+        print(
+            f"Rango de ticket:     [{estadisticas['ticket_min']:,.2f}, "
+            f"{estadisticas['ticket_max']:,.2f}] u. m."
+        )
+        print(
+            f"Percentiles P25/P75/P90: {estadisticas['percentil_25']:,.2f} / "
+            f"{estadisticas['percentil_75']:,.2f} / {estadisticas['percentil_90']:,.2f} u. m."
+        )
+        print(
+            f"Ventas rentables / pérdida: {estadisticas['ventas_rentables']} / "
+            f"{estadisticas['ventas_con_perdida']} "
+            f"({estadisticas['tasa_rentabilidad_pct']:,.2f} % rentables)"
+        )
 
         print("\n=== Ventas por mes ===")
         if mensual.empty:
@@ -166,7 +186,8 @@ class MenuConsola:
     @staticmethod
     def _mostrar_opciones() -> None:
         print("\n========================================")
-        print(" SISTEMA DE ANÁLISIS DE VENTAS (POO)")
+        print(" SISTEMA DE ANÁLISIS DE VENTAS")
+        print(" Multiparadigma: POO + Funcional")
         print("========================================")
         print("1. Ingresar una venta manual")
         print("2. Cargar y limpiar archivo CSV")

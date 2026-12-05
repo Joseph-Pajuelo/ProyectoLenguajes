@@ -8,6 +8,11 @@ import pandas as pd
 
 from ventas.analisis import AnalizadorVentas
 from ventas.carga import CargadorDatos
+from ventas.funcional import (
+    aplicar_pipeline,
+    crear_filtro_categoria,
+    resumir_ventas_funcional,
+)
 from ventas.limpieza import LimpiadorVentas
 
 
@@ -102,13 +107,19 @@ class GestorVentas:
         self.fuente_actual = "Sin datos"
 
     def obtener_analizador(self, categorias_filtradas: list[str] | None = None) -> AnalizadorVentas:
-        """Retorna un AnalizadorVentas sobre los datos limpios (opcionalmente filtrados)."""
+        """Retorna un AnalizadorVentas aplicando un pipeline funcional inmutable si hay filtro."""
         if categorias_filtradas is None or self.datos_limpios.empty:
             return AnalizadorVentas(self.datos_limpios)
-        filtrado: pd.DataFrame = self.datos_limpios[
-            self.datos_limpios["categoría"].isin(categorias_filtradas)
-        ].reset_index(drop=True)
+        # Uso explícito de pipeline funcional + closure de filtrado por categorías
+        filtrado: pd.DataFrame = aplicar_pipeline(
+            self.datos_limpios,
+            crear_filtro_categoria(categorias_filtradas),
+        )
         return AnalizadorVentas(filtrado)
+
+    def obtener_resumen_funcional_objetos(self) -> dict[str, float]:
+        """Resume las instancias Venta válidas usando map y functools.reduce."""
+        return resumir_ventas_funcional(self.limpiador.ventas_validas)
 
     def obtener_resumen_calidad(self) -> dict[str, int]:
         """Retorna los conteos de calidad de los registros procesados."""
